@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Scrapling crawl checkpoints
+crawl_data/
+
+# Output files (keep the directory, ignore scraped data)
+output/*.json
+output/*.csv
+!output/.gitkeep
